@@ -1,0 +1,151 @@
+[23:32:49.734] SYN_SENT StudentID_XOR=2[23:32:49.734] DEBUG[23:32:49.734] DEBUG Received response len=8
+[23:32:49.735] DEBUG type=2, seq=0, ack=1
+[23:32:49.735] SYN_ACK_RECV ack=1
+[23:32:49.735] CONNECTED
+[23:32:49.735] DATA_SENT seq=0 bytes=0-58, pkt_len=67
+[23:32:49.735] DATA_SENT seq=1 bytes=59-98, pkt_len=48
+[23:32:49.735] DATA_SENT seq=2 bytes=99-166, pkt_len=76
+[23:32:49.735] DATA_SENT seq=3 bytes=167-243, pkt_len=85
+[23:32:49.735] DATA_SENT seq=4 bytes=244-283, pkt_len=48
+[23:32:49.735] DATA_SENT seq=5 bytes=284-340, pkt_len=65
+[23:32:49.735] DATA_SENT seq=6 bytes=341-394, pk[23:32:49.[23:32:49.735] ACK_RECV ack=0
+[23:32:49.737] ACK_RECV ack=0
+[23:32:49.739] ACK_RECV ack=0
+[23:32:49.741] ACK_RECV ack=0
+[23:32:49.742] ACK_RECV ack=0
+[23:32:50.041] TIMEOUT_RETRANSMIT seq=0
+[23:32:50.042] TIMEOUT_RETRANSMIT seq=1
+[23:32:50.042] TIMEOUT_RETRANSMIT seq=2
+[23:32:50.043] TIMEOUT_RETRANSMIT seq=3
+[23:32:50.043] TIMEOUT_RETRANSMIT seq=4
+[23:32:50.043] TIMEOUT_RETRANSMIT seq=5
+[23:32:50.044] TIMEOUT_RETRANSMIT seq=6
+[23:32:50.045] ACK_RECV ack=2
+[23:32:50.045] DATA_ACKED seq=1 rtt=4.46ms
+[23:32:50.046] DATA_SENT seq=7 bytes=395-442, pkt_len=56
+[23:32:50.047] ACK_RECV ack=7
+[23:32:50.047] DATA_ACKED seq=6 rtt=6.31ms
+[23:32:50.049] DATA_SENT seq=8 bytes=443-506, pkt_len=72
+[23:32:50.049] DATA_SENT seq=9 bytes=507-580, pkt_len=82
+[23:32:50.049] DATA_SENT seq=10 bytes=581-651, pkt_len=79
+[23:32:50.050] DATA_SENT seq=11 bytes=652-704, pkt_len=61
+[23:32:50.050] DATA_SENT seq=12 bytes=705-748, pkt_len=52
+[23:32:50.050] ACK_RECV ack=7
+[23:32:50.051] ACK_RECV ack=7
+[23:32:50.053] ACK_RECV ack=7
+[23:32:50.055] ACK_RECV ack=8
+[23:32:50.055] DATA_ACKED seq=7 rtt=8.35ms
+[23:32:50.056] DATA_SENT seq=13 bytes=749-811, pkt_len=71
+[23:32:50.056] ACK_RECV ack=9
+[23:32:50.056] DATA_ACKED seq=8 rtt=7.83ms
+[23:32:50.058] DATA_SENT seq=14 bytes=812-889, pkt_len=86
+[23:32:50.058] ACK_RECV ack=10
+[23:32:50.058] DATA_ACKED seq=9 rtt=9.01ms
+[23:32:50.060] DATA_SENT seq=15 bytes=890-947, pkt_len=66
+[23:32:50.060] ACK_RECV ack=10
+[23:32:50.061] ACK_RECV ack=10
+[23:32:50.062] ACK_RECV ack=10
+[23:32:50.064] ACK_RECV ack=10
+[23:32:50.066] ACK_RECV ack=10
+[23:32:50.353] TIMEOUT_RETRANSMIT seq=10
+[23:32:50.354] TIMEOUT_RETRANSMIT seq=11
+[23:32:50.354] TIMEOUT_RETRANSMIT seq=12
+[23:32:50.356] ACK_RECV ack=16
+[23:32:50.357] DATA_ACKED seq=15 rtt=296.98ms
+[23:32:50.358] DATA_SENT seq=16 bytes=948-1008, pkt_len=69
+[23:32:50.358] DATA_SENT seq=17 bytes=1009-1048, pkt_len=48
+[23:32:50.358] DATA_SENT seq=18 bytes=1049-1099, pkt_len=59
+[23:32:50.358] DATA_SENT seq=19 bytes=1100-1165, pkt_len=74
+[23:32:50.358] DATA_SENT seq=20 bytes=1166-1210, pkt_len=53
+[23:32:50.358] DATA_SENT seq=21 bytes=1211-1261, pkt_len=59
+[23:32:50.359] DATA_SENT seq=22 bytes=1262-1335, pkt_len=82
+[23:32:50.359] ACK_RECV ack=16
+[23:32:50.360] ACK_RECV ack=16
+[23:32:50.362] ACK_RECV ack=17
+[23:32:50.362] DATA_ACKED seq=16 rtt=3.97ms
+[23:32:50.363] ACK_RECV ack=18
+[23:32:50.363] DATA_ACKED seq=17 rtt=5.10ms
+[23:32:50.365] DATA_SENT seq=23 bytes=1336-1411, pkt_len=84
+[23:32:50.365] ACK_RECV ack=19
+[23:32:50.365] DATA_ACKED seq=18 rtt=6.96ms
+[23:32:50.366] DATA_SENT seq=24 bytes=1412-1460, pkt_len=57
+[23:32:50.366] ACK_RECV ack=20
+[23:32:50.366] DATA_ACKED seq=19 rtt=8.20ms
+[23:32:50.368] DATA_SENT seq=25 bytes=1461-1501, pkt_len=49
+[23:32:50.368] ACK_RECV ack=21
+[23:32:50.368] DATA_ACKED seq=20 rtt=9.55ms
+[23:32:50.369] DATA_SENT seq=26 bytes=1502-1578, pkt_len=85
+[23:32:50.369] ACK_RECV ack=21
+[23:32:50.370] ACK_RECV ack=21
+[23:32:50.372] ACK_RECV ack=21
+[23:32:50.665] TIMEOUT_RETRANSMIT seq=21
+[23:32:50.666] TIMEOUT_RETRANSMIT seq=22
+[23:32:50.668] ACK_RECV ack=22
+[23:32:50.668] DATA_ACKED seq=21 rtt=3.58ms
+[23:32:50.668] TIMEOUT_RETRANSMIT seq=23
+[23:32:50.669] TIMEOUT_RETRANSMIT seq=24
+[23:32:50.670] TIMEOUT_RETRANSMIT seq=25
+[23:32:50.672] DATA_SENT seq=27 bytes=1579-1648, pkt_len=78
+[23:32:50.672] ACK_RECV ack=23
+[23:32:50.673] DATA_ACKED seq=22 rtt=8.11ms
+[23:32:50.673] TIMEOUT_RETRANSMIT seq=26
+[23:32:50.675] DATA_SENT seq=28 bytes=1649-1722, pkt_len=82
+[23:32:50.675] ACK_RECV ack=27
+[23:32:50.675] DATA_ACKED seq=26 rtt=2.18ms
+[23:32:50.677] DATA_SENT seq=29 bytes=1723-1760, pkt_len=46
+[23:32:50.677] ACK_RECV ack=27
+[23:32:50.678] ACK_RECV ack=27
+[23:32:50.680] ACK_RECV ack=28
+[23:32:50.680] DATA_ACKED seq=27 rtt=8.46ms
+[23:32:50.682] ACK_RECV ack=28
+[23:32:50.683] ACK_RECV ack=29
+[23:32:50.684] DATA_ACKED seq=28 rtt=8.86ms
+[23:32:50.977] TIMEOUT_RETRANSMIT seq=29
+[23:32:51.289] TIMEOUT_RETRANSMIT seq=29
+[23:32:51.290] ACK_RECV ack=30
+[23:32:51.290] DATA_ACKED seq=29 rtt=1.62ms
+[23:32:51.297] FIN_SENT
+en=84
+[23:32:50.365] DROP Packet dropped (simulated loss)
+[23:32:50.366] DEBUG Received packet type=3, len=57
+[23:32:50.366] DATA_RECV seq=24 len=49, actual_recv=57
+[23:32:50.367] ACK_SENT ack=21
+[23:32:50.368] DEBUG Received packet type=3, len=49
+[23:32:50.368] DATA_RECV seq=25 len=41, actual_recv=49
+[23:32:50.368] ACK_SENT ack=21
+[23:32:50.369] DEBUG Received packet type=3, len=85
+[23:32:50.369] DATA_RECV seq=26 len=77, actual_recv=85
+[23:32:50.369] ACK_SENT ack=21
+[23:32:50.665] DEBUG Received packet type=3, len=59
+[23:32:50.666] DATA_RECV seq=21 len=51, actual_recv=59
+[23:32:50.666] ACK_SENT ack=22
+[23:32:50.667] DEBUG Received packet type=3, len=82
+[23:32:50.667] DATA_RECV seq=22 len=74, actual_recv=82
+[23:32:50.667] ACK_SENT ack=23
+[23:32:50.669] DEBUG Received packet type=3, len=84
+[23:32:50.670] DATA_RECV seq=23 len=76, actual_recv=84
+[23:32:50.670] ACK_SENT ack=27
+[23:32:50.670] DEBUG Received packet type=3, len=57
+[23:32:50.670] DATA_RECV seq=24 len=49, actual_recv=57
+[23:32:50.671] ACK_SENT ack=27
+[23:32:50.671] DEBUG Received packet type=3, len=49
+[23:32:50.671] DATA_RECV seq=25 len=41, actual_recv=49
+[23:32:50.671] ACK_SENT ack=27
+[23:32:50.672] DEBUG Received packet type=3, len=78
+[23:32:50.672] DATA_RECV seq=27 len=70, actual_recv=78
+[23:32:50.673] ACK_SENT ack=28
+[23:32:50.673] DEBUG Received packet type=3, len=85
+[23:32:50.674] DATA_RECV seq=26 len=77, actual_recv=85
+[23:32:50.674] ACK_SENT ack=28
+[23:32:50.675] DEBUG Received packet type=3, len=82
+[23:32:50.675] DATA_RECV seq=28 len=74, actual_recv=82
+[23:32:50.675] ACK_SENT ack=29
+[23:32:50.677] DEBUG Received packet type=3, len=46
+[23:32:50.677] DROP Packet dropped (simulated loss)
+[23:32:50.978] DEBUG Received packet type=3, len=46
+[23:32:50.978] DROP Packet dropped (simulated loss)
+[23:32:51.289] DEBUG Received packet type=3, len=46
+[23:32:51.289] DATA_RECV seq=29 len=38, actual_recv=46
+[23:32:51.289] ACK_SENT ack=30
+[23:32:51.297] DEBUG Received packet type=5, len=8
+[23:32:51.297] FIN_RECV Connection closing
